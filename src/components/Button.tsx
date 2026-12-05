@@ -1,16 +1,16 @@
 import { Pressable, StyleSheet, Text } from "react-native";
-import { colors, radius } from "../src/theme";
+import { colors, fontSize, fontWeight, radius } from "../../src/theme";
 
-const Button = (props: buttonProps) => {
+const Button = (props: ButtonProps) => {
   return (
     <Pressable style={styles.parent}>
-      <Text style={[styles.text]} onPress={props.onPress}>
+      <Text style={styles.text} onPress={props.onPress}>
         {props.title}
       </Text>
     </Pressable>
   );
 };
-type buttonProps = {
+type ButtonProps = {
   title: string;
   onPress: () => void;
 };
@@ -26,5 +26,7 @@ const styles = StyleSheet.create({
   },
   text: {
     color: colors.white,
+    fontSize: fontSize.lg,
+    fontWeight: fontWeight.semibold,
   },
 });

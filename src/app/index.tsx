@@ -1,6 +1,6 @@
 import { colors, fontSize, fontWeight } from "@/theme";
 import { StyleSheet, Text, View } from "react-native";
-import Button from "../../components/Button";
+import Button from "../components/Button";
 
 export default function Index() {
   return (
