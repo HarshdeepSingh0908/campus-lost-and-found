@@ -1,9 +1,17 @@
+import { colors, fontSize, fontWeight } from "@/theme";
 import { StyleSheet, Text, View } from "react-native";
+import Button from "../../components/Button";
 
 export default function Index() {
   return (
     <View style={styles.container}>
       <Text style={styles.title}>Lost Something on campus?</Text>
+      <Button
+        title="Press Me"
+        onPress={() => {
+          console.log("pressed");
+        }}
+      />
     </View>
   );
 }
@@ -13,11 +21,11 @@ const styles = StyleSheet.create({
     flex: 1,
     alignItems: "center",
     justifyContent: "center",
-    backgroundColor: "#F5F6FA",
+    backgroundColor: colors.background,
   },
   title: {
-    fontSize: 26,
-    fontWeight: 800,
-    color: "#111827",
+    fontSize: fontSize.title,
+    fontWeight: fontWeight.extrabold,
+    color: colors.text,
   },
 });
