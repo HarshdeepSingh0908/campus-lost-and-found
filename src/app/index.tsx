@@ -1,17 +1,20 @@
+import Button from "@/components/Button";
+import StatusBadge from "@/components/StatusBadge";
 import { colors, fontSize, fontWeight } from "@/theme";
 import { StyleSheet, Text, View } from "react-native";
-import Button from "../components/Button";
 
 export default function Index() {
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>Lost Something on campus?</Text>
+      <Text style={styles.title}>Lost something on campus?</Text>
       <Button
         title="Press Me"
         onPress={() => {
           console.log("pressed");
         }}
       />
+      <StatusBadge status="lost" />
+      <StatusBadge status="found" />
     </View>
   );
 }

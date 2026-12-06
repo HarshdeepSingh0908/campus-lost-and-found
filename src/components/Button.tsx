@@ -22,6 +22,7 @@ const styles = StyleSheet.create({
     backgroundColor: colors.primary,
     alignItems: "center",
     justifyContent: "center",
+    alignSelf: "stretch",
   },
   text: {
     color: colors.white,
