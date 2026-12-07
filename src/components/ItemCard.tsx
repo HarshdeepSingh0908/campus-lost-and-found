@@ -11,7 +11,7 @@ const ItemCard = ({ item, onPress }: ItemCardProps) => {
   return (
     <Pressable style={styles.parent} onPress={onPress}>
       <View style={styles.cube}>
-        <Ionicons name={"cube"} size={30} color={colors.primary} />
+        <Ionicons name={"cube-outline"} size={30} color={colors.primary} />
       </View>
       <View style={styles.info}>
         <View style={styles.statusInfo}>
@@ -24,13 +24,21 @@ const ItemCard = ({ item, onPress }: ItemCardProps) => {
           {item.title}
         </Text>
         <View style={styles.metaRow}>
-          <Ionicons name="location" size={14} color={colors.textMuted} />
+          <Ionicons
+            name="location-outline"
+            size={14}
+            color={colors.textMuted}
+          />
           <Text style={styles.metaText} numberOfLines={1}>
             {item.location}
           </Text>
         </View>
         <View style={styles.metaRow}>
-          <Ionicons name="calendar" size={14} color={colors.textMuted} />
+          <Ionicons
+            name="calendar-outline"
+            size={14}
+            color={colors.textMuted}
+          />
           <Text style={styles.metaText} numberOfLines={1}>
             {item.date}
           </Text>
