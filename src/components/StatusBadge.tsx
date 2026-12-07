@@ -1,7 +1,7 @@
 import { colors, fontSize, fontWeight, radius } from "@/theme";
 import { StyleSheet, Text, View } from "react-native";
 
-export type Status = "lost" | "found"|;
+export type Status = "lost" | "found";
 
 type StatusBadgeProps = {
   status: Status;
