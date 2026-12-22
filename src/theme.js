@@ -15,14 +15,14 @@ export const colors = {
   found: "#059669",
   foundText: "#047857",
   foundLight: "#D1FAE5",
-} as const;
+};
 
 export const radius = {
   sm: 8,
   md: 12,
   lg: 16,
   pill: 999,
-} as const;
+};
 
 export const space = {
   xs: 4,
@@ -31,7 +31,7 @@ export const space = {
   lg: 16,
   xl: 24,
   xxl: 32,
-} as const;
+};
 export const fontSize = {
   xs: 11,
   sm: 13,
@@ -41,7 +41,7 @@ export const fontSize = {
   xl: 18,
   title: 26,
   display: 30,
-} as const;
+};
 
 export const fontWeight = {
   regular: "400",
@@ -49,4 +49,4 @@ export const fontWeight = {
   semibold: "600",
   bold: "700",
   extrabold: "800",
-} as const;
+};

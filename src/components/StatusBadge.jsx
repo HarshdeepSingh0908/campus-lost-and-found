@@ -1,18 +1,15 @@
 import { colors, fontSize, fontWeight, radius } from "@/theme";
 import { StyleSheet, Text, View } from "react-native";
 
-export type Status = "lost" | "found";
-
-type StatusBadgeProps = {
-  status: Status;
-};
-
-const palette: Record<Status, { bg: string; text: string; dot: string }> = {
+// Colours for each status. To add a new status, add one row here.
+const palette = {
   lost: { bg: colors.lostLight, text: colors.lostText, dot: colors.lost },
   found: { bg: colors.foundLight, text: colors.foundText, dot: colors.found },
 };
 
-const StatusBadge = ({ status }: StatusBadgeProps) => {
+// Props:
+//   status - "lost" or "found"
+const StatusBadge = ({ status }) => {
   const c = palette[status];
 
   return (

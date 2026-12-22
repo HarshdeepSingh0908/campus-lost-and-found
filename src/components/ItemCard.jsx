@@ -1,13 +1,11 @@
 import { colors, fontSize, fontWeight, radius, space } from "@/theme";
-import { Item } from "@/types";
 import { Ionicons } from "@expo/vector-icons";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import StatusBadge from "./StatusBadge";
-type ItemCardProps = {
-  item: Item;
-  onPress: () => void;
-};
-const ItemCard = ({ item, onPress }: ItemCardProps) => {
+// Props:
+//   item    - one item: { id, status, category, title, location, date }
+//   onPress - the function to run when the card is tapped
+const ItemCard = ({ item, onPress }) => {
   return (
     <Pressable style={styles.parent} onPress={onPress}>
       <View style={styles.cube}>

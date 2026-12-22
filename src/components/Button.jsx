@@ -1,11 +1,10 @@
 import { colors, fontSize, fontWeight, radius } from "@/theme";
 import { Pressable, StyleSheet, Text } from "react-native";
 
-type ButtonProps = {
-  title: string;
-  onPress: () => void;
-};
-const Button = (props: ButtonProps) => {
+// Props:
+//   title   - the text shown on the button
+//   onPress - the function to run when the button is tapped
+const Button = (props) => {
   return (
     <Pressable style={styles.parent} onPress={props.onPress}>
       <Text style={styles.text}>{props.title}</Text>

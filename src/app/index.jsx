@@ -2,9 +2,10 @@ import Button from "@/components/Button";
 import ItemCard from "@/components/ItemCard";
 import StatusBadge from "@/components/StatusBadge";
 import { colors, fontSize, fontWeight, space } from "@/theme";
-import { Item } from "@/types";
 import { StyleSheet, Text, View } from "react-native";
-const testItems: Item[] = [
+// Every item looks like this:
+// { id, status: "lost" | "found", category, title, location, date }
+const testItems = [
   {
     id: "1",
     status: "lost",
